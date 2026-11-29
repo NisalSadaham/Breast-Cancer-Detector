@@ -84,7 +84,7 @@ Breast_cancer_detector/
 ├── dataset/
 │   └── data.csv
 │
-├── Data_exploration.py
+├── ETA.py
 ├── Data_preprocessing.py
 ├── Neural_network.py
 ├── model_training.py
@@ -129,7 +129,7 @@ pip install -r requirements.txt
 
 Run the Python files in the following order:
 
-1. `Data_exploration.py`
+1. `ETA.py`
 2. `Data_preprocessing.py`
 3. `model_training.py`
 4. `evaluation.py`
